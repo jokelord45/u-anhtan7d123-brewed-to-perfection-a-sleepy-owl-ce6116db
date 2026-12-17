@@ -223,6 +223,7 @@ def draw():
     c.circle(282, 510, 27, PINK)                             # cheeks
     c.circle(524, 510, 27, PINK)
     c.text("Z", 648, 252, 7, TEAL_D)
+    c.text("Z", 700, 214, 5, TEAL)  # smaller drifting Z, deepening the sleepiness
     # apron with straps, pocket and a hopeful little heart
     c.line(318, 566, 282, 660, 22, TEAL_D)
     c.line(486, 566, 522, 660, 22, TEAL_D)
